@@ -1,0 +1,212 @@
+{
+  "main": {
+    "id": "9e90ca2f0940c17b",
+    "type": "split",
+    "children": [
+      {
+        "id": "8ee067cfd96d1bcc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "03161344b7f8897d",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9c64b78c187ac1bd",
+    "type": "split",
+    "children": [
+      {
+        "id": "35f443ec2ad61c32",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "00c68e1b3c3f4052",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "386e438772354372",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "63bbd71c4aa1de42",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "4441b1c431e23581",
+    "type": "split",
+    "children": [
+      {
+        "id": "d51c39bc424a57ae",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "90dca475aef7fd62",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "c4a96eb9aca673c8",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "c0ee15c4515a3b07",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b71ea8e91fd72a4e",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "8aefd6f940d129dc",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "03161344b7f8897d",
+  "lastOpenFiles": [
+    "vault/workflow.md",
+    "venv/Lib/site-packages/certifi/__pycache__/__main__.cpython-311.pyc",
+    "venv/Lib/site-packages/certifi/__pycache__/core.cpython-311.pyc",
+    "venv/Lib/site-packages/certifi/__pycache__/__init__.cpython-311.pyc",
+    "venv/Lib/site-packages/certifi/__main__.py",
+    "venv/Lib/site-packages/certifi/__pycache__",
+    "venv/Lib/site-packages/certifi/__init__.py",
+    "venv/Lib/site-packages/certifi/py.typed",
+    "venv/Lib/site-packages/certifi/cacert.pem",
+    "venv/Lib/site-packages/certifi/core.py",
+    "venv/Lib/site-packages/certifi",
+    "venv/Lib/site-packages/sentence_transformers/sparse_encoder/model_card_template.md",
+    "venv/Lib/site-packages/sentence_transformers/sentence_transformer/model_card_template.md",
+    "venv/Lib/site-packages/sentence_transformers/cross_encoder/model_card_template.md",
+    "venv/Lib/site-packages/sentence_transformers/base/model_card_template.md",
+    "venv/Lib/site-packages/huggingface_hub/templates/datasetcard_template.md",
+    "venv/Lib/site-packages/huggingface_hub/templates/modelcard_template.md",
+    "venv/Lib/site-packages/scipy/ndimage/tests/dots.png",
+    "venv/Lib/site-packages/scipy/fft/_pocketfft/LICENSE.md",
+    "venv/Lib/site-packages/networkx/drawing/tests/baseline/test_house_with_colors.png",
+    "venv/Lib/site-packages/networkx/drawing/tests/baseline/test_display_shortest_path.png",
+    "venv/Lib/site-packages/networkx/drawing/tests/baseline/test_display_labels_and_colors.png",
+    "venv/Lib/site-packages/networkx/drawing/tests/baseline/test_display_house_with_colors.png",
+    "venv/Lib/site-packages/networkx/drawing/tests/baseline/test_display_empty_graph.png",
+    "venv/Lib/site-packages/networkx/drawing/tests/baseline/test_display_complex.png",
+    "venv/Lib/site-packages/numpy/random/LICENSE.md",
+    "venv/Lib/site-packages/sympy/plotting/tests/test_region_xor.png",
+    "venv/Lib/site-packages/sympy/plotting/tests/test_region_or.png",
+    "venv/Lib/site-packages/sympy/plotting/tests/test_region_not.png",
+    "vault/pega.md"
+  ]
+}
